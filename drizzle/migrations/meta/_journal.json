@@ -36,6 +36,13 @@
       "when": 1795899503365,
       "tag": "0004_scope_staff_role_reads",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795899662795,
+      "tag": "0005_pause_automatic_founder_provisioning",
+      "breakpoints": true
     }
   ]
 }

@@ -34,4 +34,4 @@ use the editor.
 - Use authenticated server functions to call permission-enforcing PostgreSQL RPCs for management writes; immutable audits and authorization must remain transactional and cannot trust the browser.
 - Ranks and individual permission overrides live in protected tables separate from profiles; user-editable identity must never grant privileges.
 - Store management entities in typed-kind records with structured payloads and separate conversations; this keeps shared moderation workflows consistent while retaining entity-specific validation.
-- Founder provisioning requires a private invite and verified email; no first-signup or user-metadata privilege assignment is allowed.
+- Founder provisioning requires a private invite and independently verified email; automatic provisioning is paused while signup auto-confirmation is enabled, since an auto-confirmed timestamp is not proof of ownership.

@@ -2,10 +2,11 @@
 - [x] Connected dashboard and navigation with neon-violet visual system
 - [x] Apply uploaded violet-and-black reference without embedding it as an app image
 - [x] Email accounts, Minecraft profiles, recovery, secure rank permissions
-- [x] Verified-email Founder access for the selected account
+- [ ] Founder activation — automatic provisioning paused for immediate signup; requires separate trusted email ownership verification
 - [x] Staff and rank management, history and audit logs
 - [x] Tickets, conversations, assignments and internal notes
 - [x] Applications, customizable questions and decisions
 - [x] Editable rules, announcements, sanctions and settings
 - [x] Desktop/mobile navigation, public content, registration validation, ten tests and setup instructions
-- [ ] Signed-in ticket, application and Founder workflows — blocked: no registered account; temporary test-account capability unavailable
+- [x] Immediate signup without email confirmation — verified with a real test member account
+- [ ] Staff-side ticket, application and Founder workflows — awaiting a separately verified staff account

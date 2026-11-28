@@ -23,7 +23,7 @@ The development server starts on port 8080 in the Lovable environment. For a loc
 
 ## Accounts and Founder setup
 
-Register at `/auth` using an email, password, and Minecraft username. Confirm the email before signing in. The reserved Founder account is provisioned only after verifying its selected email; ordinary members never receive staff permissions automatically. Minecraft identification is display-only, not proof of account ownership, and never requires a Minecraft or Microsoft password.
+Register at `/auth` using an email, password, and Minecraft username. New accounts sign in immediately without email confirmation. Automatic Founder provisioning is paused: an auto-confirmed account does not prove email ownership. The private invitation is retained for separate trusted verification and privileged activation; existing Founder assignments remain unchanged. Ordinary members never receive staff permissions automatically. Minecraft identification is display-only, not proof of account ownership, and never requires a Minecraft or Microsoft password.
 
 Password recovery is public at `/reset-password`. Signed-in password changes require the current password. Authentication hashing and session handling are managed by Cloud Auth.
 

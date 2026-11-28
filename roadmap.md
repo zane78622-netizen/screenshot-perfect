@@ -1,4 +1,5 @@
 # VOID CRAFT
+- [ ] Windows local website download, launcher and setup instructions
 - [x] Connected dashboard and navigation with neon-violet visual system
 - [x] Apply uploaded violet-and-black reference without embedding it as an app image
 - [x] Email accounts, Minecraft profiles, recovery, secure rank permissions

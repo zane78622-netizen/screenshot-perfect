@@ -35,3 +35,4 @@ use the editor.
 - Ranks and individual permission overrides live in protected tables separate from profiles; user-editable identity must never grant privileges.
 - Store management entities in typed-kind records with structured payloads and separate conversations; this keeps shared moderation workflows consistent while retaining entity-specific validation.
 - Founder provisioning requires a private invite and independently verified email; automatic provisioning is paused while signup auto-confirmation is enabled, since an auto-confirmed timestamp is not proof of ownership.
+- Local source exports use the loopback-only launcher in scripts/start-local.mjs to map public Cloud settings into server environment variables; this keeps authenticated actions working without exporting privileged credentials or changing managed clients.

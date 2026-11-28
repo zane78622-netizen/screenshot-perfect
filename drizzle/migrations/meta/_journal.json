@@ -29,6 +29,13 @@
       "when": 1795899349187,
       "tag": "0003_record_validation_and_ordering",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795899503365,
+      "tag": "0004_scope_staff_role_reads",
+      "breakpoints": true
     }
   ]
 }

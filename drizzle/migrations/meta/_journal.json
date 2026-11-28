@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795898802229,
+      "tag": "0000_void_craft_management",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795898886257,
+      "tag": "0001_verified_founder_provisioning",
+      "breakpoints": true
+    }
+  ]
+}

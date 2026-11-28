@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep domain types and permission helpers in `src/lib/void`, management views in `src/components/void`, and distinct pages in `src/routes`; this separates reusable workflows from navigation.
+- Use authenticated server functions to call permission-enforcing PostgreSQL RPCs for management writes; immutable audits and authorization must remain transactional and cannot trust the browser.
+- Ranks and individual permission overrides live in protected tables separate from profiles; user-editable identity must never grant privileges.
+- Store management entities in typed-kind records with structured payloads and separate conversations; this keeps shared moderation workflows consistent while retaining entity-specific validation.
+- Founder provisioning requires a private invite and verified email; no first-signup or user-metadata privilege assignment is allowed.

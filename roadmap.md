@@ -7,4 +7,5 @@
 - [x] Tickets, conversations, assignments and internal notes
 - [x] Applications, customizable questions and decisions
 - [x] Editable rules, announcements, sanctions and settings
-- [ ] Verification, tests and setup instructions
+- [x] Desktop/mobile navigation, public content, registration validation, ten tests and setup instructions
+- [ ] Signed-in ticket, application and Founder workflows — blocked: no registered account; temporary test-account capability unavailable

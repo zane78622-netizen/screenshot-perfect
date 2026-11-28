@@ -16,7 +16,6 @@ import { Route as AdministrationRouteImport } from './routes/administration'
 import { Route as AnnouncementsRouteImport } from './routes/announcements'
 import { Route as ApplicationsRouteImport } from './routes/applications'
 import { Route as AuthRouteImport } from './routes/auth'
-import { Route as IndexRouteImport } from './routes/index_'
 import { Route as NotificationsRouteImport } from './routes/notifications'
 import { Route as PermissionsRouteImport } from './routes/permissions'
 import { Route as PunishmentsRouteImport } from './routes/punishments'
@@ -59,11 +58,6 @@ const ApplicationsRoute = ApplicationsRouteImport.update({
 const AuthRoute = AuthRouteImport.update({
   id: '/auth',
   path: '/auth',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/index_',
-  path: '/index',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NotificationsRoute = NotificationsRouteImport.update({
@@ -115,7 +109,6 @@ export interface FileRoutesByFullPath {
   '/announcements': typeof AnnouncementsRoute
   '/applications': typeof ApplicationsRoute
   '/auth': typeof AuthRoute
-  '/index': typeof IndexRoute
   '/notifications': typeof NotificationsRoute
   '/permissions': typeof PermissionsRoute
   '/punishments': typeof PunishmentsRoute
@@ -133,7 +126,6 @@ export interface FileRoutesByTo {
   '/announcements': typeof AnnouncementsRoute
   '/applications': typeof ApplicationsRoute
   '/auth': typeof AuthRoute
-  '/index': typeof IndexRoute
   '/notifications': typeof NotificationsRoute
   '/permissions': typeof PermissionsRoute
   '/punishments': typeof PunishmentsRoute
@@ -152,7 +144,6 @@ export interface FileRoutesById {
   '/announcements': typeof AnnouncementsRoute
   '/applications': typeof ApplicationsRoute
   '/auth': typeof AuthRoute
-  '/index_': typeof IndexRoute
   '/notifications': typeof NotificationsRoute
   '/permissions': typeof PermissionsRoute
   '/punishments': typeof PunishmentsRoute
@@ -172,7 +163,6 @@ export interface FileRouteTypes {
     | '/announcements'
     | '/applications'
     | '/auth'
-    | '/index'
     | '/notifications'
     | '/permissions'
     | '/punishments'
@@ -190,7 +180,6 @@ export interface FileRouteTypes {
     | '/announcements'
     | '/applications'
     | '/auth'
-    | '/index'
     | '/notifications'
     | '/permissions'
     | '/punishments'
@@ -208,7 +197,6 @@ export interface FileRouteTypes {
     | '/announcements'
     | '/applications'
     | '/auth'
-    | '/index_'
     | '/notifications'
     | '/permissions'
     | '/punishments'
@@ -227,7 +215,6 @@ export interface RootRouteChildren {
   AnnouncementsRoute: typeof AnnouncementsRoute
   ApplicationsRoute: typeof ApplicationsRoute
   AuthRoute: typeof AuthRoute
-  IndexRoute: typeof IndexRoute
   NotificationsRoute: typeof NotificationsRoute
   PermissionsRoute: typeof PermissionsRoute
   PunishmentsRoute: typeof PunishmentsRoute
@@ -287,13 +274,6 @@ declare module '@tanstack/react-router' {
       path: '/auth'
       fullPath: '/auth'
       preLoaderRoute: typeof AuthRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/index_': {
-      id: '/index_'
-      path: '/index'
-      fullPath: '/index'
-      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/notifications': {
@@ -363,7 +343,6 @@ const rootRouteChildren: RootRouteChildren = {
   AnnouncementsRoute: AnnouncementsRoute,
   ApplicationsRoute: ApplicationsRoute,
   AuthRoute: AuthRoute,
-  IndexRoute: IndexRoute,
   NotificationsRoute: NotificationsRoute,
   PermissionsRoute: PermissionsRoute,
   PunishmentsRoute: PunishmentsRoute,

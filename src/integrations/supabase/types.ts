@@ -252,6 +252,10 @@ export type Database = {
       manage_rank: { Args: { input: Json }; Returns: string }
       manage_record: { Args: { input: Json }; Returns: string }
       manage_staff: { Args: { input: Json }; Returns: undefined }
+      move_record: {
+        Args: { direction: number; target: string }
+        Returns: undefined
+      }
       read_notification: { Args: { target: string }; Returns: undefined }
       send_message: {
         Args: { content: string; staff_note?: boolean; target: string }
